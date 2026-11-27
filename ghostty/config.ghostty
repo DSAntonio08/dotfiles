@@ -1,0 +1,53 @@
+# Ghostty: Solarized Light, opaque, lots of padding.
+# Lives in ~/.config/dotfiles/ghostty, linked to ~/.config/ghostty.
+
+font-family = JetBrains Mono
+font-size = 12
+# medium instead of regular: thicker strokes, so text looks darker and crisper on the light bg
+font-style = Medium
+font-style-italic = Medium Italic
+font-style-bold = ExtraBold
+font-style-bold-italic = ExtraBold Italic
+
+window-padding-x = 24
+window-padding-y = 20
+window-padding-balance = true
+window-theme = light
+
+background-opacity = 1
+
+# text colours: sepia trial (Solarized original: fg #586e75, 7=#657b83 8=#93a1a1 10=#586e75 11=#657b83 12=#839496 14=#93a1a1 15=#073642)
+background = #fdf6e3
+foreground = #2b2420
+cursor-color = #2b2420
+cursor-text = #fdf6e3
+selection-background = #eee8d5
+selection-foreground = #16110e
+
+# light-theme mapping: "black" is light, "white" is dark, so tools written for dark terminals stay readable
+palette = 0=#eee8d5
+palette = 1=#dc322f
+palette = 2=#859900
+palette = 3=#b58900
+palette = 4=#268bd2
+palette = 5=#d33682
+palette = 6=#2aa198
+palette = 7=#7a6a58
+palette = 8=#a39480
+palette = 9=#cb4b16
+palette = 10=#2b2420
+palette = 11=#6e5d4c
+palette = 12=#8a7a66
+palette = 13=#6c71c4
+palette = 14=#a39480
+palette = 15=#16110e
+
+# cursor (kept from the old config)
+cursor-style = block
+custom-shader = shaders/cursor_warp.glsl
+custom-shader-animation = always
+
+# no GNOME popups: no right-click menu, no toasts, no "Close Window?" dialog
+right-click-action = ignore
+app-notifications = false
+confirm-close-surface = false

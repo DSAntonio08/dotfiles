@@ -1,0 +1,10 @@
+# editor junk
+*.swp
+*.swo
+*~
+*.bak
+
+# wallpapers: keep the folder, decide per image.
+# big images bloat the repo forever (even after deleting them), and only push
+# stuff you're actually allowed to share. to keep one out: add it below.
+# wallpaper/some-big-image.png
