@@ -45,7 +45,8 @@ palette = 15=#16110e
 # cursor (kept from the old config)
 cursor-style = block
 custom-shader = shaders/cursor_warp.glsl
-custom-shader-animation = always
+# "true" = only animate in the focused window; "always" redrew every frame forever and ate CPU/GPU
+custom-shader-animation = true
 
 # no GNOME popups: no right-click menu, no toasts, no "Close Window?" dialog
 right-click-action = ignore
