@@ -69,7 +69,7 @@ user units). on systemd distros just delete that line in `niri/config.kdl`.
 │   ├── Notifications.qml popups, top right
 │   ├── Lock.qml          lock screen (Mod+Shift+L)
 │   ├── Wallpaper.qml     wallpaper + its picker (Mod+Shift+W)
-│   ├── Wall.qml          current wallpaper + bar colours taken from it
+│   ├── Wall.qml          current wallpaper + bar colours
 │   ├── Niri.qml          workspaces + windows from `niri msg -j event-stream`
 │   ├── Sys.qml           cpu + mem from /proc
 │   └── MonoText.qml      text in the theme font
@@ -86,9 +86,9 @@ top to bottom: workspaces (little square = has windows, violet = the one
 you're on), the focused window's title (sideways), tray, cpu, mem, volume,
 clock. scroll on vol to change it, click to mute. click a workspace to go there.
 
-the bar takes the average colour of the current wallpaper, text flips between
-cream and ink black so it stays readable. no wallpaper = plain beige.
-`Mod+Shift+B` flips between that and plain beige (remembered).
+the bar is plain beige or black (`#32302c`, the average colour of
+`sculpture.png`). `Mod+Shift+B` flips between the two (remembered), text flips
+between cream and ink black so it stays readable.
 
 quickshell has no niri module (at least in 0.3.1), so `Niri.qml` just reads
 niri's event stream. works fine.
@@ -104,7 +104,7 @@ the ones that matter, `Mod+Shift+C` shows all of them.
 | `Mod+X`               | clipboard history                            |
 | `Mod+Shift+L`         | lock                                         |
 | `Mod+Shift+W`         | wallpaper picker (lists `wallpaper/` + `none` for plain beige, remembers the pick) |
-| `Mod+Shift+B`         | bar colour: from the wallpaper, or plain beige |
+| `Mod+Shift+B`         | bar colour: plain beige or black |
 | `Mod+Q`               | close window                                 |
 | `Mod+H` / `Mod+L`     | focus column left / right                    |
 | `Mod+J` / `Mod+K`     | workspace down / up                          |

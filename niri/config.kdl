@@ -137,7 +137,7 @@ binds {
     Mod+X hotkey-overlay-title="Clipboard History" { spawn "qs" "ipc" "call" "clipboard" "toggle"; }
     Mod+Shift+L hotkey-overlay-title="Lock the Screen" { spawn "qs" "ipc" "call" "lock" "lock"; }
     Mod+Shift+W hotkey-overlay-title="Pick a Wallpaper" { spawn "qs" "ipc" "call" "wallpaper" "toggle"; }
-    Mod+Shift+B hotkey-overlay-title="Bar: Wallpaper Colour / Beige" { spawn "qs" "ipc" "call" "bar" "toggle"; }
+    Mod+Shift+B hotkey-overlay-title="Bar: Beige / Black" { spawn "qs" "ipc" "call" "bar" "toggle"; }
 
     Mod+F hotkey-overlay-title="Run an Applicaton: Firefox" { spawn "firefox"; }
 

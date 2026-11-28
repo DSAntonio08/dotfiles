@@ -37,6 +37,7 @@ Singleton {
     // shape
     readonly property int barWidth: 46     // the bar sits on the left edge
     readonly property color barColor: "#e9ddb3"   // solid desktop beige (for see-through: #AARRGGBB, e.g. #80e9ddb3 = 50%)
+    readonly property color barBlack: "#32302c"   // the other bar colour (Mod+Shift+B), avg colour of sculpture.png
     readonly property int border: 2
     readonly property int gap: 10       // keep in sync with niri's `gaps`
 }
